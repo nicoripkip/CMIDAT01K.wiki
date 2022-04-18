@@ -15,7 +15,10 @@
 <br>
 1) Via de site moet er worden genavigeerd naar het inloggen scherm.
 <img src="https://user-images.githubusercontent.com/35970881/163865961-43b385fb-f865-44dd-ae4e-6edef8ac8072.png" />
-
+<br>
+<br>
+2) Druk op de knop van een nieuw account aanmaken
+<img src="https://user-images.githubusercontent.com/35970881/163866527-a93445ec-a89b-404b-9d9a-1283cf353a61.png" />
 </p>
 
 ## Template toevoegen
