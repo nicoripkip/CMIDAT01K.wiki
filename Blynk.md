@@ -57,7 +57,8 @@ Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoege
 <img src="https://user-images.githubusercontent.com/35970881/163869753-421d13a4-8243-42fa-b575-196aef747bef.png" />
 <br>
 <br>
-3) 
+3) Vervolgens gaat u een datastream toevoegen. De datastreams zorgen ervoor dat er wegen worden geopend om data te kunnen versturen en opvragen via het platform. Deze datastreams kunt u openzetten door naar het tapje datastreams te navigeren. En vervolgens rechtsboven op + New Datastreams te drukken en voor Virtual Pin te kiezen. Hiermee kunt u een virtuele dataweg openzetten om vervolgens data via te versturen.
+<img src="https://user-images.githubusercontent.com/35970881/163870962-1525eb4e-3b2c-4be3-a2e2-02139dd6bc68.png" />
 
 </p>
 
