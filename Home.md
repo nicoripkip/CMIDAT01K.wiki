@@ -15,6 +15,11 @@ Dit project is samengesteld met een aantal componenten. Deze componenten hebben 
 
 <ul>
  <li>Willekeurige keukenventilator</li>
+ <li>Heltec ESP32 LoRa V2</li>
+ <li>Plywood 3mm</li>
+ <li>TC74 Temperatuur sensor</li>
+ <li>LCD display</li>
+ <li>Relay</li>
 </ul>
 </p>
 
