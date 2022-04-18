@@ -59,6 +59,10 @@ Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoege
 <br>
 3) Vervolgens gaat u een datastream toevoegen. De datastreams zorgen ervoor dat er wegen worden geopend om data te kunnen versturen en opvragen via het platform. Deze datastreams kunt u openzetten door naar het tapje datastreams te navigeren. En vervolgens rechtsboven op + New Datastreams te drukken en voor Virtual Pin te kiezen. Hiermee kunt u een virtuele dataweg openzetten om vervolgens data via te versturen.
 <img src="https://user-images.githubusercontent.com/35970881/163870962-1525eb4e-3b2c-4be3-a2e2-02139dd6bc68.png" />
+<br>
+<br>
+4) Vervolgens is het de bedoeling dat u al deze datastreams gaat toevoegen om ervoor te zorgen dat de ventilator een verbinding kan maken met het platform. al deze datastreams zullen worden gebruikt voor het regelen van data tussen de middleware en de ventilator.
+<img src="https://user-images.githubusercontent.com/35970881/163871260-2f377464-e520-4926-9761-0043d2823fff.png" />
 
 </p>
 
