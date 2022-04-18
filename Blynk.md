@@ -11,7 +11,7 @@
 ## Account
 <p>
  Allereerst moet er een account aangemaakt worden om de Blynk services te maken. Dit kan gedaan worden via de website van <a href="https://blynk.io/">Blynk</a>
-![image](https://user-images.githubusercontent.com/35970881/163865961-43b385fb-f865-44dd-ae4e-6edef8ac8072.png)
+<img src="https://user-images.githubusercontent.com/35970881/163865961-43b385fb-f865-44dd-ae4e-6edef8ac8072.png" />
 
 </p>
 
