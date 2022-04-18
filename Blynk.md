@@ -80,6 +80,7 @@ Om een widget toe te voegen aan de middleware moet er worden genavigeerd naar he
 
 
 </p>
+
 ## Device toevoegen
 
 # Implementatie
