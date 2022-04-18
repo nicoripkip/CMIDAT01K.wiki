@@ -25,7 +25,8 @@
 <img src="https://user-images.githubusercontent.com/35970881/163867266-b32afb78-1c36-428f-8472-d8e138174694.png" />
 <br>
 <br>
-4) Vervolgens krijgt u een email met een bevestiging in uw inbox. Bevestig uw account en uw account is aangemaakt.
+4) Vervolgens krijgt u een email met een bevestiging in uw inbox. Bevestig uw account en uw account is aangemaakt. U heeft nu de mogelijkheid om
+in te loggen op het Blynk platform. Dit kan zowel in de app als in de webinterface.
 </p>
 
 ## Template toevoegen
