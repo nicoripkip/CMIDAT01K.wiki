@@ -61,6 +61,7 @@ Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoege
 <img src="https://user-images.githubusercontent.com/35970881/163870962-1525eb4e-3b2c-4be3-a2e2-02139dd6bc68.png" />
 <br>
 <br>
+
 ### Datastreams
 4) Vervolgens is het de bedoeling dat u al deze datastreams gaat toevoegen om ervoor te zorgen dat de ventilator een verbinding kan maken met het platform. al deze datastreams zullen worden gebruikt voor het regelen van data tussen de middleware en de ventilator.
 <img src="https://user-images.githubusercontent.com/35970881/163871260-2f377464-e520-4926-9761-0043d2823fff.png" />
