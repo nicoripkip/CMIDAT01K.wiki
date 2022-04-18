@@ -4,11 +4,6 @@ Deze ventilator is gemaakt aan de hand van het vak DataScience voor IOT. Voor di
 Het project is opgezet nadat ik door de winkel liep en een willekeurige ventilator in het schap zag staan. Toen dacht ik van: Het zou leuk zijn om deze ventilator op een sensor aan te sluiten. En nadat ik de ventilator had gekocht, is dit project geboren. <br><br>
 </p>
 
-# Software
-<p>
-
-</p>
-
 # Hardware
 <p>
 Dit project is samengesteld met een aantal componenten. Deze componenten hebben allemaal een verschillende taak en deze zorgen ervoor dat het product goed kan functioneren. De onderdelen die zijn gebruikt zijn:
@@ -31,6 +26,15 @@ In de ventilator bevindt zich een AC motor. Deze motor stuurt de bladen aan van 
 <br>
 Ook moest ervoor gezorgt worden dat de computer in de ventilator zijn voeding kan krijgen via de voedingsadapter aan de ventilator. Hiervoor heb ik een transformator gebruikt. De transformator die ik heb gebruikt zet 230VAC om naar 12VDC. Hierdoor kan ik een printplaat van stroom voorzien via een power supply en de computer voeden in de ventilator.
 
+</p>
+
+# Software
+<p>
+Om de hardware te kunnen aansturen is er ook software nodig. Deze software is beschikbaar op de github repository onder code en kan door iedereen gecloned worden, die het wil gebruiken. <br><br>
+De taal waarin de software is geschreven is: C++. De reden waarom er in deze taal is geschreven is, omdat deze taal een grote hoeveelheid aan microcontrollers ondersteunt en als developer heel dicht bij de hardware programmeert. Daarnaast is deze taal ook bloedjesnel en verijst het vrij weinig resources op de microcontroller. <br><br>
+Het software pakket is opgedeelt in 2 onderdelen. Allereerste onderdeel is de node, oftewel het IOT device. De software voor dit device zorgt ervoor, dat alle data via de sensor verzamelt kan worden. Het 2e onderdeel van de software is de Gateway. Deze software zorgt ervoor dat het IOT device zich aan het LoRa netwerk kan verbinden. Alletwee de codepakketten staan onder code in de github repository.
+<br><br>
+Voor installatie ga naar het kopje installatie in de wiki.
 </p>
 
 # Methodes
