@@ -49,6 +49,8 @@ Deze widgets zijn:
 <br>
 
 Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoegen. <br><br>
+
+### Template toevoegen
 1) Dit kan gedaan worden, te navigeren met de knop met de 9 bollen en door rechtsboven op de knop met + New Template te drukken
 <img src="https://user-images.githubusercontent.com/35970881/163869352-ffaab166-5857-49cd-96c5-fad5e7ad5c94.png" />
 <br>
@@ -57,19 +59,27 @@ Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoege
 <img src="https://user-images.githubusercontent.com/35970881/163869753-421d13a4-8243-42fa-b575-196aef747bef.png" />
 <br>
 <br>
+
+### Datastreams toevoegen
 3) Vervolgens gaat u een datastream toevoegen. De datastreams zorgen ervoor dat er wegen worden geopend om data te kunnen versturen en opvragen via het platform. Deze datastreams kunt u openzetten door naar het tapje datastreams te navigeren. En vervolgens rechtsboven op + New Datastreams te drukken en voor Virtual Pin te kiezen. Hiermee kunt u een virtuele dataweg openzetten om vervolgens data via te versturen.
 <img src="https://user-images.githubusercontent.com/35970881/163870962-1525eb4e-3b2c-4be3-a2e2-02139dd6bc68.png" />
 <br>
 <br>
-
-### Datastreams
 4) Vervolgens is het de bedoeling dat u al deze datastreams gaat toevoegen om ervoor te zorgen dat de ventilator een verbinding kan maken met het platform. al deze datastreams zullen worden gebruikt voor het regelen van data tussen de middleware en de ventilator.
 <img src="https://user-images.githubusercontent.com/35970881/163871260-2f377464-e520-4926-9761-0043d2823fff.png" />
 <br>
 <br>
-5) Nadat u deze datastreams heeft toegevoegd is het tijd om widgets te maken. Via deze
-</p>
 
+### Widgets toevoegen
+5) Nadat u deze datastreams heeft toegevoegd is het tijd om widgets te maken. Via deze widgets kunt u activiteiten gaan toevoegen aan uw middleware. Via de widgets kunt u data plotten in uw middleware, maar het is ook mogelijk om data vanuit het middleware te versturen naar de ventilator. <br>
+Om een widget toe te voegen aan de middleware moet er worden genavigeerd naar het kopje Web Dashboard. Vanuit hier kan de webinterface worden ingericht. Sleep vervolgens een widget vanuit de zijbalk naar het scherm.
+<img src="https://user-images.githubusercontent.com/35970881/163872234-f6343b89-56fb-418d-b491-2cc881207e26.png" />
+<br>
+<br>
+6) 
+
+
+</p>
 ## Device toevoegen
 
 # Implementatie
