@@ -13,7 +13,7 @@
  Allereerst moet er een account aangemaakt worden om de Blynk services te maken. Dit kan gedaan worden via de website van <a href="https://blynk.io/">Blynk</a>
 <br>
 <br>
-Via de site moet er worden genavigeerd naar het inloggen scherm.
+1) Via de site moet er worden genavigeerd naar het inloggen scherm.
 <img src="https://user-images.githubusercontent.com/35970881/163865961-43b385fb-f865-44dd-ae4e-6edef8ac8072.png" />
 
 </p>
