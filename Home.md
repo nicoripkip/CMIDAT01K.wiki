@@ -2,7 +2,10 @@
 
 
 # Over
-
+<p>
+Deze ventilator is gemaakt aan de hand van het vak DataScience voor IOT. Voor dit project moest er een device worden gemaakt, wat data via een sensor verzameld en deze verstuurd naar een middleware. Via de middleware wordt de data tentoongesteld die verzameld is. <br>
+Het project is opgezet nadat ik door de winkel liep en een willekeurige ventilator in het schap zag staan. Toen dacht ik van: Het zou leuk zijn om deze ventilator op een sensor aan te sluiten. En nadat ik de ventilator had gekocht, is dit project geboren. <br>
+</p>
 
 # Software
 
