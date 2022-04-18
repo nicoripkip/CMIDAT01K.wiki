@@ -31,9 +31,17 @@ in te loggen op het Blynk platform. Dit kan zowel in de app als in de webinterfa
 
 ## Template toevoegen
 <p>
-Voordat u een apparaat kan koppelen aan het Blynk platform moet er eerst een template worden aangemaakt. Dit template zorgt ervoor dat data die naar de middleware wordt verzonden, op een bepaalde manier wordt verwerkt en tentoon gesteld. Ook kan via de template verschillende acties worden toegevoegd in de vorm van widgets. Binnen Blynk zijn betaalde en gratis widgets. In deze uitleg wordt gebruik gemaakt van de gratis widgets. Deze widgets zijn:
+Voordat u een apparaat kan koppelen aan het Blynk platform moet er eerst een template worden aangemaakt. Dit template zorgt ervoor dat data die naar de middleware wordt verzonden, op een bepaalde manier wordt verwerkt en tentoon gesteld. Ook kan via de template verschillende acties worden toegevoegd in de vorm van widgets. Binnen Blynk zijn betaalde en gratis widgets. In deze uitleg wordt gebruik gemaakt van de gratis widgets. 
+<br>
+Deze widgets zijn:
 <ul>
- <li>Knop</li>
+ <li>Switch</li>
+ <li>Slider</li>
+ <li>LED</li>
+ <li>Label</li>
+ <li>Gauge</li>
+ <li>Chart</li>
+ <li>Text input</li>
 </ul>
 </p>
 
