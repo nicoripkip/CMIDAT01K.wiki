@@ -21,7 +21,7 @@
 <img src="https://user-images.githubusercontent.com/35970881/163866527-a93445ec-a89b-404b-9d9a-1283cf353a61.png" />
 
 3) Voer in de balk met email een email-address in en ga vervolgens akkoord met de Terms and Conditions.
-<img src="https://user-images.githubusercontent.com/35970881/163867266-b32afb78-1c36-428f-8472-d8e138174694.png"
+<img src="https://user-images.githubusercontent.com/35970881/163867266-b32afb78-1c36-428f-8472-d8e138174694.png" />
 </p>
 
 ## Template toevoegen
