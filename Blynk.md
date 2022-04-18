@@ -23,6 +23,9 @@
 <br>
 3) Voer in de balk met email een email-address in en ga vervolgens akkoord met de Terms and Conditions.
 <img src="https://user-images.githubusercontent.com/35970881/163867266-b32afb78-1c36-428f-8472-d8e138174694.png" />
+<br>
+<br>
+4) Vervolgens krijgt u een email met een bevestiging in uw inbox. Bevestig uw account en uw account is aangemaakt.
 </p>
 
 ## Template toevoegen
