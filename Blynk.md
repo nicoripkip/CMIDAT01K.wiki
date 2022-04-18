@@ -48,12 +48,13 @@ Deze widgets zijn:
 <br>
 <br>
 
-Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoegen. <br>
+Maar voordat we hier mee gaan spelen, gaan we eerst een nieuwe template toevoegen. <br><br>
 1) Dit kan gedaan worden, te navigeren met de knop met de 9 bollen en door rechtsboven op de knop met + New Template te drukken
 <img src="https://user-images.githubusercontent.com/35970881/163869352-ffaab166-5857-49cd-96c5-fad5e7ad5c94.png" />
 <br>
 <br>
-2) 
+2) Vervolgens voeren we de informatie in de velden die we moeten invullen. Geef de template een passende naam, zodat de template makkelijk terug te vinden is. Voer bij Hardware de esp32 in en bij connection type WiFi. Een beschrijving van de template is niet nodig, maar kan voor andere mensen verklaren wat de template inhoud.
+<img src="https://user-images.githubusercontent.com/35970881/163869753-421d13a4-8243-42fa-b575-196aef747bef.png" />
 </p>
 
 ## Device toevoegen
