@@ -85,7 +85,8 @@ Voor implementatie van Blynk, kunt u <a href="https://github.com/nicoripkip/CMID
 
 ### The Things Network
 <p>
-The Things Network is een middleware specifiek voor LoRa devices. The Things Network is een middleware en Netwerk van duizenden LoRa devices over de gehele wereld. Om dit te gebruiken, moet er gebruik gemaakt
+The Things Network is een middleware specifiek voor LoRa devices. The Things Network is een middleware en Netwerk van duizenden LoRa devices over de gehele wereld. Om dit te gebruiken, moet er gebruik gemaakt worden van een GateWay & een Node. De Gateway is poort naar het netwerk en de node is de sensor die de data verzamelt. De Node wordt gekoppeld aan de gateway en deze kan dan vervolgens data naar The Things Network sturen. <br><br>
+Om dit toe te passen is wel een hoop technische kennis nodig. Je hebt een speciale netwerkchip nodig die kan opereren op de frequentie van het netwerk. <br/>
 </p>
 
 ## Technieken
