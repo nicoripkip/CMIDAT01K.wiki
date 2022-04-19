@@ -61,6 +61,21 @@ Daarnaast moest er gekozen worden voor verschillende software technieken om de s
 Het uitgebreide proces is <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Proces#software">hier</a> te vinden in de wiki.
 
 ## Middleware
+<p>
+Ook heb ik voor het project een middleware moeten kiezen. Ik heb naar een aantal opties gekeken, die mij trokken. Deze opties zijn:
+<ul>
+ <li>Thingspeak</li>
+ <li>Blynk</li>
+ <li>TheThingsNetwork</li>
+</ul>
+</p>
+
+### Thingspeak
+<p>
+Allereerst heb ik naar het Thingspeak platform gekeken. Dit is een betaald, maar basis IOT platform waar via wifi data naartoe gestuurd kan worden. Dit platform heeft support voor plots, maar daar houdt het ook bij op. Qua functionaliteiten was het niet spannend genoeg voor mijn project, omdat de functionaliteiten ontbraken voor het aansturen van verschillende devices.
+</p>
+
+### Blynk
 
 ## Technieken
 <p>
