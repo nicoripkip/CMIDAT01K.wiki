@@ -45,6 +45,8 @@ Voor installatie ga naar het kopje installatie in de <a href="https://github.com
 
 
 # Toekomst
-
+<p>
+Als toekomstplannen wil ik zelf, een goede gateway aansluiten 
+</p>
 
 # Credit
