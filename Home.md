@@ -35,7 +35,8 @@ Dit project is samengesteld met een aantal componenten. Deze componenten hebben 
 In de ventilator bevindt zich een AC motor. Deze motor stuurt de bladen aan van de ventilator om ervoor te zorgen dat hierdoor lucht wordt verplaatst. Om ervoor te zorgen dat de ventilator via de ESP32 en het LoRa netwerk aangestuurd kan worden, moesten er een aantal dingen aangepast gaan worden. De challange hierbij is: Hoe ga ik ervoor zorgen, dat de ventilator aan en uit gaat op basis van de temperatuur van de sensor. Dit is mede een challange omdat ik via DC voltage een AC voltage motor ga aansturen. De oplossing die ik hiervoor heb gevonden, is een relay. Een relay is een switch, die op basis van een magneet aan/uit gezet kan worden. Hierdoor kan ik via de switch de AC stroom laten lopen en de magneet aansturen met DC stroom.
 <br>
 <br>
-Ook moest ervoor gezorgt worden dat de computer in de ventilator zijn voeding kan krijgen via de voedingsadapter aan de ventilator. Hiervoor heb ik een transformator gebruikt. De transformator die ik heb gebruikt zet 230VAC om naar 12VDC. Hierdoor kan ik een printplaat van stroom voorzien via een power supply en de computer voeden in de ventilator.
+Ook moest ervoor gezorgt worden dat de computer in de ventilator zijn voeding kan krijgen via de voedingsadapter aan de ventilator. Hiervoor heb ik een transformator gebruikt. De transformator die ik heb gebruikt zet 230VAC om naar 12VDC. Hierdoor kan ik een printplaat van stroom voorzien via een power supply en de computer voeden in de ventilator. <br>
+Dit probleem wil ik thuis recreeren met een ventilator. Vervolgens wil ik deze via het netwerk kunnen bedienen en uitlezen.
 
 </p>
 <br>
