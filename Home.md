@@ -100,7 +100,9 @@ Om dit toe te passen is wel een hoop technische kennis nodig. Je hebt een specia
 <br>
 
 # Demonstratie
-<img src="https://1drv.ms/v/s!AhJhZx6Iw1arj_51r0_kGp7k49iYeg?e=R1lVih" />
+<p>
+Klik <a href="https://1drv.ms/v/s!AhJhZx6Iw1arj_51r0_kGp7k49iYeg?e=R1lVih">hier</a> voor het bekijken van een demo video
+</p>
 
 # Toekomst
 <p>
