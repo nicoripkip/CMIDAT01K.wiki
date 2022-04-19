@@ -73,7 +73,7 @@ Het uitgebreide proces is <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/
 
 # Toekomst
 <p>
-Als toekomstplannen wil ik zelf, een goede gateway aansluiten. Dit wordt een officiele gateway van LoRa zelf en geen zelf in elkaar geknutselde gateway. Dit geeft meer stabiliteit en dat vind The Things Network ook leuker. <br>
+Als toekomstplannen wil ik zelf, een goede gateway aansluiten. Dit wordt een officiele gateway van LoRa zelf en geen zelf in elkaar geknutselde gateway. Dit geeft meer stabiliteit en dat vind The Things Network ook leuker. <br><br>
 Vervolgens wil verschillende ventilator nodes maken. Nu heb ik 1 ventilator draaiende, maar ik wil ervoor zorgen dat er meerdere netwerk gestuurde ventilators samen in een ruimte de temperatuur gaan meten en daaruit een gemiddelde trekken, om vervolgens de kamer te verkoelen. Ook wil ik gaan berekenen, hoe lang het gemiddeld duurt voordat een kamer verkoelt is. Deze gegevens wil ik vervolgens plotten
 </p>
 
