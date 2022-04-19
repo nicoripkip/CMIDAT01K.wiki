@@ -27,6 +27,7 @@ In de ventilator bevindt zich een AC motor. Deze motor stuurt de bladen aan van 
 Ook moest ervoor gezorgt worden dat de computer in de ventilator zijn voeding kan krijgen via de voedingsadapter aan de ventilator. Hiervoor heb ik een transformator gebruikt. De transformator die ik heb gebruikt zet 230VAC om naar 12VDC. Hierdoor kan ik een printplaat van stroom voorzien via een power supply en de computer voeden in de ventilator.
 
 </p>
+<br>
 
 # Software
 <p>
