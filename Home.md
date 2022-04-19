@@ -3,6 +3,16 @@
 Deze ventilator is gemaakt aan de hand van het vak DataScience voor IOT. Voor dit project moest er een device worden gemaakt, wat data via een sensor verzameld en deze verstuurd naar een middleware. Via de middleware wordt de data tentoongesteld die verzameld is. <br><br>
 Het project is opgezet nadat ik door de winkel liep en een willekeurige ventilator in het schap zag staan. Toen dacht ik van: Het zou leuk zijn om deze ventilator op een sensor aan te sluiten. En nadat ik de ventilator had gekocht, is dit project geboren. <br><br>
 </p>
+<br>
+
+# Het probleem
+<p>
+In de zomer kan het soms vrij warm zijn. Om voor verkoeling te zorgen is het handig om een ventilator aan te zetten die de ruimte verkoelt. Soms kan het handig zijn, om op een afstand de ventilator aan te zetten en te monitoren hoe de huidige temperatuur en luchtvochtigheid in de kamer is. 
+<br><br>
+Hierdoor is het IOT probleem gekomen: Hoe stuur ik een ventilator aan via het netwerk en kan ik deze uitlezen aan de hand van sensoren.
+<br><br>
+
+</p>
 
 # Hardware
 <p>
@@ -39,7 +49,9 @@ Voor installatie ga naar het kopje installatie in de <a href="https://github.com
 </p>
 
 # Methodes
-
+<p>
+ 
+</p>
 
 # Demonstratie
 
