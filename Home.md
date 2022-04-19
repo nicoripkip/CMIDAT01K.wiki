@@ -10,9 +10,8 @@ Het project is opgezet nadat ik door de winkel liep en een willekeurige ventilat
 In de zomer kan het soms vrij warm zijn. Om voor verkoeling te zorgen is het handig om een ventilator aan te zetten die de ruimte verkoelt. Soms kan het handig zijn, om op een afstand de ventilator aan te zetten en te monitoren hoe de huidige temperatuur en luchtvochtigheid in de kamer is. 
 <br><br>
 Hierdoor is het IOT probleem gekomen: Hoe stuur ik een ventilator aan via het netwerk en kan ik deze uitlezen aan de hand van sensoren?
-<br><br>
-
 </p>
+<br>
 
 # Hardware
 <p>
