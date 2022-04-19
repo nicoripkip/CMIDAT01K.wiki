@@ -52,10 +52,13 @@ Ook moest ervoor gezorgt worden dat de computer in de ventilator zijn voeding ka
 Dit probleem wil ik thuis recreeren met een ventilator. Vervolgens wil ik deze via het netwerk kunnen bedienen en uitlezen.
 
 <br><br>
-Het uitgebreide proces is te vinden <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Proces#hardware">hier</a> in de wiki.
+Het uitgebreide proces is <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Proces#hardware">hier</a> te vinden in de wiki.
 </p>
 
 ## Software
+Voor software gold voornamelijk dat de programmeertaal die gekozen moest worden. Daarnaast golden er nog een aantal software technieken over hoe ik de data ging opslaan. Allereerst moest ik kiezen uit een goed ondersteunde programmeertaal om het proces te versimpelen. Ikzelf heb gekozen voor de programmeertaal: C++. Deze programmeertaal heeft goede support rondom microcontrollers. Ook vereist deze programmeertaal weinig processorkracht en weinig systeemresources. Hierdoor is de programmeertaal zeer krachtig op low end devices. <br><br>
+Daarnaast moest er gekozen worden voor verschillende software technieken om de software goed te laten functioneren. Qua software technieken heb ik gekozen voor onder andere arrays, custom calibratie functie met eigen berekening en heb ik gebruik gemaakt van functies uit de arduino bibliotheek. <br><br>
+Het uitgebreide proces is <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Proces#software">hier</a> te vinden in de wiki.
 
 ## Middleware
 
