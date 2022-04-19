@@ -76,6 +76,17 @@ Allereerst heb ik naar het Thingspeak platform gekeken. Dit is een betaald, maar
 </p>
 
 ### Blynk
+<p>
+Blynk is net zoals Thingspeak een middleware op basis van wifi verbinding, alhoewel Blynk ook support heeft voor protocollen zoals, Bluetooth, GSM en USB. Blynk biedt een veel bredere support aan functionaliteiten aan dan Thingspeak. Dit geld voornamelijk voor functionaliteiten zoals besturing van apparaten, type plots die ingesteld kunnen worden, en het gebruik van verschillende type manieren voor het presenteren van data op het platform. Ook biedt Blynk een mobiele app aan voor het bekijken van de data. <br> <br>
+Het nadeel van Blynk tegenover Thingspeak is, dat Blynk veel moeilijker te implementeren is. Je voegt data toe via Thingspeak via een rest api. Hierdoor heeft Thingspeak oneindig support aan apparaten wat data kan toevoegen aan het platform. In tegenstelling tot Blynk waarbij het platform maar support heeft voor een handjevol aan microcontrollers. Ook is Blynk moeilijker te implementeren en is er meer technische kennis nodig van het platform. Maar daarentegen biedt Blynk veel meer functionaliteiten.
+<br><br>
+Voor implementatie van Blynk, kunt u <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Blynk">hier</a> op de wiki vinden.
+</p>
+
+### The Things Network
+<p>
+The Things Network is een middleware specifiek voor LoRa devices. The Things Network is een middleware en Netwerk van duizenden LoRa devices over de gehele wereld. Om dit te gebruiken, moet er gebruik gemaakt
+</p>
 
 ## Technieken
 <p>
