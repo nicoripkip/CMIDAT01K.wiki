@@ -27,7 +27,7 @@ Vervolgens moest ik nadenken over hoe ik de temperatuur en luchtvochtigheid ging
  <li>BMP280 temperatuur sensor</li>
 </ul>
 
-Dit zijn 3 opties aan sensoren
+Dit zijn 3 opties aan sensoren. Ik ben gegaan voor de thermoresistor. Ik heb deze keuze gemaakt omdat deze sensor zelf te calibreren is en daardoor zelf een berekening voor kan schrijven, die ervoor zorgt dat de temperatuur klopt met de omgeving.
 </p>
 
 ## Hardware
