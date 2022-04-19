@@ -34,7 +34,7 @@ Om de hardware te kunnen aansturen is er ook software nodig. Deze software is be
 De taal waarin de software is geschreven is: C++. De reden waarom er in deze taal is geschreven is, omdat deze taal een grote hoeveelheid aan microcontrollers ondersteunt en als developer heel dicht bij de hardware programmeert. Daarnaast is deze taal ook bloedjesnel en verijst het vrij weinig resources op de microcontroller. <br><br>
 Het software pakket is opgedeelt in 2 onderdelen. Allereerste onderdeel is de node, oftewel het IOT device. De software voor dit device zorgt ervoor, dat alle data via de sensor verzamelt kan worden. Het 2e onderdeel van de software is de Gateway. Deze software zorgt ervoor dat het IOT device zich aan het LoRa netwerk kan verbinden. Alletwee de codepakketten staan onder code in de github repository.
 <br><br>
-Voor installatie ga naar het kopje installatie in de wiki.
+Voor installatie ga naar het kopje installatie in de <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Installatie">wiki</a>.
 </p>
 
 # Methodes
