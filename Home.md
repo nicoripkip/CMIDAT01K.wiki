@@ -92,13 +92,6 @@ Om dit toe te passen is wel een hoop technische kennis nodig. Je hebt een specia
 </p>
 <img src="https://user-images.githubusercontent.com/35970881/164081316-5e21521f-807f-4d43-813c-e34630eafcdf.png" />
 
-
-## Technieken
-<p>
-
-</p>
-<br>
-
 # Demonstratie
 <p>
 Klik <a href="https://1drv.ms/v/s!AhJhZx6Iw1arj_51r0_kGp7k49iYeg?e=R1lVih">hier</a> voor het bekijken van een demo video
