@@ -18,9 +18,16 @@ De ventilator representeerd een airco systeem. In een groot gebouw kunnen allema
 # Methodes
 ## Oplossingen
 <p>
-Voordat ik kon beginnen met het bouwen van het IOT project, moest ik eerst nadenken over verschillende oplossingen van het probleem. De eerste vragen die in mij opkwamen waren: Hoe ga ik de ventilator aansturen, aangezien het gewoon een keukenventilator was, zonder enige vorm van intelligentie. 
+Voordat ik kon beginnen met het bouwen van het IOT project, moest ik eerst nadenken over verschillende oplossingen van het probleem. De eerste vragen die in mij opkwamen waren: Hoe ga ik de ventilator aansturen, aangezien het gewoon een keukenventilator was, zonder enige vorm van intelligentie. De oplossing die ik hier voor bedacht heb is het aansturen via een microcontroller, aangezien dat de eenvoudigste en efficientste 
 <br><br>
-Vervolgens moest ik nadenken over hoe ik de temperatuur en luchtvochtigheid ging uitlezen. Dit moet precies gebeuren omdat, anders de ventilator de kamer bij een te lage temperatuur gaat verkoelen of hij gaat pas bij een veel te hoge temperatuur de kamer verkoelen. 
+Vervolgens moest ik nadenken over hoe ik de temperatuur en luchtvochtigheid ging uitlezen. Dit moet precies gebeuren omdat, anders de ventilator de kamer bij een te lage temperatuur gaat verkoelen of hij gaat pas bij een veel te hoge temperatuur de kamer verkoelen. Hiervoor moest ik kiezen uit een aantal sensoren. Deze sensoren waren:
+<ul>
+ <li>TC74 I2C temperatuur sensor</li>
+ <li>ThermoResistor</li>
+ <li>BMP280 temperatuur sensor</li>
+</ul>
+
+Dit zijn 3 opties aan sensoren
 </p>
 
 ## Hardware
