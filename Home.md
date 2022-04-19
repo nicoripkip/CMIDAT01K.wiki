@@ -46,7 +46,10 @@ Voor installatie ga naar het kopje installatie in de <a href="https://github.com
 
 # Toekomst
 <p>
-Als toekomstplannen wil ik zelf, een goede gateway aansluiten 
+Als toekomstplannen wil ik zelf, een goede gateway aansluiten. Dit wordt een officiele gateway van LoRa zelf en geen zelf in elkaar geknutselde gateway. Dit geeft meer stabiliteit en 
 </p>
 
 # Credit
+<p>
+- Nico van Ommen | 1030808 | 1030808@hr.nl
+</p>
