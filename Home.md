@@ -11,7 +11,7 @@ In de zomer kan het soms vrij warm zijn. Om voor verkoeling te zorgen is het han
 <br><br>
 Hierdoor is het IOT probleem gekomen: Hoe stuur ik een ventilator aan via het netwerk en kan ik deze uitlezen aan de hand van sensoren?
 <br><br>
-De ventilator representeerd een airco systeem. In een groot gebouw kunnen allemaal aircosystemen zijn aangesloten, en deze moeten allemaal aan de hand van sensoren aangestuurd kunnen worden. Ook moet de temperatuur en luchtvochtigheid in de kamer gemeten kunnen worden en uitgelezen kunnen worden, om ervoor te zorgen dat de airco installatie precies op het juiste punt draait.
+De ventilator representeerd een airco systeem. In een groot gebouw kunnen allemaal aircosystemen zijn geinstalleerd. Het probleem is echter dat deze systemen automatisch moeten kunnen worden aangestuurd. Ook moeten deze systemen automatisch kunnen worden aangepast aan de omgeving en de informatie moet worden uitgelezen via het netwerk.
 </p>
 <br>
 
