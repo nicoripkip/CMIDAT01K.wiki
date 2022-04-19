@@ -15,6 +15,23 @@ De ventilator representeerd een airco systeem. In een groot gebouw kunnen allema
 </p>
 <br>
 
+# Methodes
+## Oplossingen
+<p>
+Voordat ik kon beginnen met het bouwen van het IOT project, moest ik eerst nadenken over verschillende oplossingen van het probleem. De eerste vragen die in mij opkwamen waren: Hoe ga ik de ventilator aansturen, aangezien het gewoon een keukenventilator was, zonder enige vorm van intelligentie. 
+<br><br>
+Vervolgens moest ik nadenken over hoe ik de temperatuur en luchtvochtigheid ging uitlezen. Dit moet precies gebeuren omdat, anders de ventilator de kamer bij een te lage temperatuur gaat verkoelen of hij gaat pas bij een veel te hoge temperatuur de kamer verkoelen. 
+</p>
+
+## Hardware
+
+## Software
+
+## Middleware
+
+## Techniques
+<br>
+
 # Hardware
 <p>
 Dit project is samengesteld met een aantal componenten. Deze componenten hebben allemaal een verschillende taak en deze zorgen ervoor dat het product goed kan functioneren. De onderdelen die zijn gebruikt zijn:
@@ -49,11 +66,7 @@ Het software pakket is opgedeelt in 2 onderdelen. Allereerste onderdeel is de no
 <br><br>
 Voor installatie ga naar het kopje installatie in de <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Installatie">wiki</a>.
 </p>
-
-# Methodes
-<p>
- 
-</p>
+<br>
 
 # Demonstratie
 
