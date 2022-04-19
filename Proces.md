@@ -9,7 +9,7 @@ Bij het het maken van de hardware is het een en ander vanaf gegaan. Allereerst h
 ## Ventilator
 <p>
 Allereerst heb ik gewoon een keukenventilator uit de Karwei gehaald. Ik had voor zo'n ventilator gekozen omdat deze aardig goedkoop zijn. Daarna heb ik de onderkant van de ventilator eraf gehaald en heb ik bekeken hoe de binnenkant van de ventilator eruit zag. Het is een heel simpel design met een paar switches en een stekker die direct op het net wordt aangesloten.
-<img src="https://user-images.githubusercontent.com/35970881/164086245-1b3bfc82-2dff-46ae-b301-45e043536c6e.png" />
+<img src="https://1drv.ms/u/s!AhJhZx6Iw1arj_8Et7FU52B59bJUKw" />
 <br><br>
 </p>
 
