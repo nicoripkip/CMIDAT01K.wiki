@@ -76,11 +76,19 @@ Om een widget toe te voegen aan de middleware moet er worden genavigeerd naar he
 <img src="https://user-images.githubusercontent.com/35970881/163872234-f6343b89-56fb-418d-b491-2cc881207e26.png" />
 <br>
 <br>
-6) 
 
-
+6) Vervolgens moet u op een widget klikken, hierbij kunt u de datastream kiezen die u aan uw widget wil toevoegen en druk vervolgens op done.
+<br><br>
 </p>
 
 ## Device toevoegen
-
-# Implementatie
+<p>
+7) Als u de template goed heeft ingesteld, is het tijd om een device toe te gaan voegen. Door een device toe te voegen, kunt u daadwerkelijk Blynk in bedrijf nemen. Allereerst drukt u op de knop "+ New Device" rechtsboven en vervolgens kiest u de linkerknop "From Template".
+<img src="https://user-images.githubusercontent.com/35970881/164157256-b49dcbe1-97c0-4897-b4e2-31fd6f2c55ea.png" />
+<br><br>
+8) Vervolgens kiest u uw vers gemaakte template en een passende naam voor uw device.
+<img src="https://user-images.githubusercontent.com/35970881/164157379-5a4c5371-fbe1-4f7d-80d6-c0aeb246c8e8.png" />
+<br><br>
+9) Vervolgens is uw device aangemaakt en klaar voor gebruik. U moet de Template ID, Device Name en Authtoken in uw code zetten en dan is Blynk opgezet bij u.
+<img src="https://user-images.githubusercontent.com/35970881/164157539-4737b1e9-c15f-4307-b960-3f0acd15d6cd.png" />
+</p>
