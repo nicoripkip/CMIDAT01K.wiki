@@ -24,7 +24,7 @@ Vervolgens heb ik een printplaatje gemaakt. Hierop heb ik een power supply gezet
 
 ## Totaal plaatje
 <p>
-Zodra de computer klaar was, was het tijd voor het bouwen van de ventilator. Ik heb uit plywood 3MM onderdelen gesneden die als basis dienen. Vervolgens heb ik alle elektronica erin gezet en heb ik de ventilator aan gesloten op de transformator en de relais. De relais heb ik vervolgens aan de computer gehangen, samen met de sensor.
+Zodra de computer klaar was, was het tijd voor het bouwen van de ventilator. Ik heb uit plywood 3MM onderdelen gesneden die als basis dienen. Vervolgens heb ik alle elektronica erin gezet en heb ik de ventilator aan gesloten op de transformator en de relais. De relais heb ik vervolgens aan de computer gehangen, samen met de sensor. Nadat ik alles heb samengevoegd, was het tijd om de ventilator te testen. Ik heb de ventilator een dag lang laten draaien met Blynk open. Hierbij heb ik gekeken, of de temperatuur goed gemonitord werd en of de ventilator aan en uit geschakeld kan worden aan de hand van de ventilator. Ook heb ik getest of de ventilator netwerk geschakeld kan worden. Dit was ook mogelijk.
 <img src="https://user-images.githubusercontent.com/35970881/164155484-99f2b26a-e6e8-4cb7-9049-29b8df26b160.png" />
 <br><br>
 </p>
