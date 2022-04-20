@@ -1,6 +1,6 @@
 # Omschrijving
 <p>
- Blynk is een middleware voor IOT. In dit programma
+ Blynk is een middleware voor IOT. Via deze middleware is het mogelijk om data te verzamelen en te presenteren via het internet. Blynk is van origine een betaalde tool, maar heeft ook een gratis plan. De tool is rijk aan functionaliteiten en communiceert gewoon via het internet. In de tutorial op deze pagina zal worden uitgelegd, hoe je bij dit project het Blynk dashboard kan namaken.
 </p>
 
 # Installatie
