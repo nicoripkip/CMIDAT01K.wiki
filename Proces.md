@@ -15,7 +15,9 @@ Allereerst heb ik gewoon een keukenventilator uit de Karwei gehaald. Ik had voor
 
 ## Computer
 <p>
-Vervolgens ben ik aan de slag gegaan met het bouwen van de computer die het systeem aan moet sturen. Hierbij moest ik allereerst voor een computer kiezen die de mogelijkheid heeft
+Vervolgens ben ik aan de slag gegaan met het bouwen van de computer die het systeem aan moet sturen. Hierbij moest ik allereerst voor een computer kiezen die de mogelijkheid heeft voor het aansturen van sensoren en het communiceren met het internet. Ikzelf heb gekozen voor de Heltec ESP32 LoRa V2. Deze heeft internet en LoRa support. Ook is de processor snel en heeft deze support voor het aansturen van hardware. <br><br>
+Vervolgens heb ik een printplaatje gemaakt. Hierop heb ik een power supply gezet voor het omzetten van 12VDC naar 5VDC. Ook heb ik een aantal pinnen gemaakt voor het verzetten van interface pinnen. Hierdoor was het makkelijker om sensoren en andere dingen aan te sluiten. Ik heb een I2C lijn opgezet en een GPIO lijn.
+<img src="https://user-images.githubusercontent.com/35970881/164154423-915adaa5-5f8d-46d7-a91a-6a4937964cbb.png" />
 <br><br>
 </p>
 
