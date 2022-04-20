@@ -23,5 +23,8 @@ Vervolgens heb ik een printplaatje gemaakt. Hierop heb ik een power supply gezet
 
 
 ## Totaal plaatje
+<p>
+Zodra de computer klaar was, was het tijd voor het bouwen van de ventilator. Hierbij
+</p>
 
 # Software
