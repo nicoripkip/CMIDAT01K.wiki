@@ -30,3 +30,10 @@ Zodra de computer klaar was, was het tijd voor het bouwen van de ventilator. Ik 
 </p>
 
 # Software
+<p>
+Qua software ben ik begonnen met het aansturen van de relais. Om te kijken of ik uberhaupt wel wisselspanning kon aansturen met gelijkspanning. Sinds dit lukte ben ik verder gegaan met het opzetten van een I2C lijn. Aan de hand van deze lijn kan ik eventueel meerdere sensoren hangen. Ook is er de mogelijkheid om andere componenten aan te hangen. Vervolgens heb ik bezig geweest met een manier om verbinding te maken met de middleware Blynk. Aan de hand van deze middleware kan ik over wifi mijn ventilator monitoren en uitlezen. <br>
+Het opzetten van Blynk was best wel irritant. Allereerst, moesten bepaalde variabelen op bepaalde plekken in het document staan, anders herkende Blynk de variabelen niet. Vervolgens had ik een verbinding, klopte mijn datastreams niet. Daarentegen was dat wel mijn eigen schuld. Vervolgens kreeg ik met Blynk een bug, dat het platform mijn switches om de zoveel keer omgooien, waardoor het achterste voren werkt. <br><br>
+Ook heb ik met LoRa geprobeert te spelen. Dat was moeilijker dan met Blynk aangezien ik geen officiele LoRa Gateway tot mijn beschikking had. (Die dingen zijn prijzig). Ik heb met een andere ESP32 LoRa versie geprobeerd een gateway te maken, maar moet zeggen dat het niet super werkt. Het verbindt tot de The Things Network, maar qua data verstuurd het de ene keer wel en de andere keer niet. Dus heb de focus voornamelijk op Blynk gelegd en niet op LoRa.
+<br><br>
+In mijn toekomst plan wil ik wel een officiele LoRa gateway aanschaffen. Dan wil ik kijken of ik dan goed via The Things Network kan communiceren.
+</p>
