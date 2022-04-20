@@ -24,7 +24,9 @@ Vervolgens heb ik een printplaatje gemaakt. Hierop heb ik een power supply gezet
 
 ## Totaal plaatje
 <p>
-Zodra de computer klaar was, was het tijd voor het bouwen van de ventilator. Hierbij
+Zodra de computer klaar was, was het tijd voor het bouwen van de ventilator. Ik heb uit plywood 3MM onderdelen gesneden die als basis dienen. Vervolgens heb ik alle elektronica erin gezet en heb ik de ventilator aan gesloten op de transformator en de relais. De relais heb ik vervolgens aan de computer gehangen, samen met de sensor.
+<img src="https://user-images.githubusercontent.com/35970881/164155484-99f2b26a-e6e8-4cb7-9049-29b8df26b160.png" />
+<br><br>
 </p>
 
 # Software
