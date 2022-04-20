@@ -50,7 +50,7 @@ In de ventilator bevindt zich een AC motor. Deze motor stuurt de bladen aan van 
 <br>
 Ook moest ervoor gezorgt worden dat de computer in de ventilator zijn voeding kan krijgen via de voedingsadapter aan de ventilator. Hiervoor heb ik een transformator gebruikt. De transformator die ik heb gebruikt zet 230VAC om naar 12VDC. Hierdoor kan ik een printplaat van stroom voorzien via een power supply en de computer voeden in de ventilator. <br>
 Dit probleem wil ik thuis recreeren met een ventilator. Vervolgens wil ik deze via het netwerk kunnen bedienen en uitlezen.
-
+<img src="https://user-images.githubusercontent.com/35970881/164085462-40bf84c7-74e7-4e70-a657-da30b5b62518.png" />
 <br><br>
 Het uitgebreide proces is <a href="https://github.com/nicoripkip/CMIDAT01K/wiki/Proces#hardware">hier</a> te vinden in de wiki.
 </p>
