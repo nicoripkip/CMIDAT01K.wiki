@@ -14,6 +14,11 @@ Allereerst heb ik gewoon een keukenventilator uit de Karwei gehaald. Ik had voor
 </p>
 
 ## Computer
+<p>
+Vervolgens ben ik aan de slag gegaan met het bouwen van de computer die het systeem aan moet sturen. Hierbij moest ik allereerst voor een computer kiezen die de mogelijkheid heeft
+<br><br>
+</p>
+
 
 ## Totaal plaatje
 
